@@ -1,6 +1,6 @@
 # Just a bunch of usefull links.
 
-## iOs
+## ios
 [developing and debugging flutter apps for ios without a mac](https://medium.com/flutter-community/developing-and-debugging-flutter-apps-for-ios-without-a-mac-8d362a8ec667)
 
 [how to sign ios apps without mac](https://medium.com/flutter-community/how-to-sign-flutter-apps-for-ios-automatically-without-a-mac-a2dc9cfa5a6c)
