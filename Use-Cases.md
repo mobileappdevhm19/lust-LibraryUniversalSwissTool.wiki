@@ -8,4 +8,4 @@
 
 **I want use my time as efficient as possible!**
 
-[test](javascript:alert(1))
+**Where is the next free seat? **
