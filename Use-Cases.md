@@ -8,4 +8,4 @@
 
 **I want use my time as efficient as possible!**
 
-**Where is the next free seat? **
+**Where is the next free seat?**
