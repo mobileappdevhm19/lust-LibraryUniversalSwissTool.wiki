@@ -4,4 +4,4 @@
 # Time Statistics
 # Pomodoro Timer
 # Tutor
-![UserStory to finding a "Tutor"](https://github.com/mobileappdevhm19/lust-LibraryUniversalSwissTool/master/design/userStories/tutor.jpg)
+![UserStory to finding a "Tutor"](https://github.com/mobileappdevhm19/lust-LibraryUniversalSwissTool/blob/master/design/userStories/tutor.jpg)
