@@ -43,7 +43,9 @@ At the time with a lot of philosophy Sukarno realized that thoughts can only gre
 2. Luise-Meier-Gymnasium
 3. B. Eng. Civil Engineering (5th semester)
 
-**Languages:** Bavarian, English (strong accent)
+**Languages:** 
+* Bavarian 
+* English (strong accent)
 
 **Main goals:** Jägermeister, Rüscherl, Rule the numbers and to drive a _BMW E30_
 
