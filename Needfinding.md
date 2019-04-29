@@ -30,13 +30,13 @@ This is a interview between our team (T) and our two personas, Sukarno (S) and G
 
 **T:** What's your worries about the university?
 
-**S:** 
+**S:** Sometimes I'm really really sure about my locker number. But than my key fits to another locker and it's like my bag moves from one locker to another and the lock, too!
 
 **G:**
 
 
 **T:** What do you don't like at your visit?
 
-**S:**
+**S:** I don't like the library in the weeks before the exams. Everyone is so stressed and it's so overcrowded. But I can understand that. I was also stressed. Two exams in one semester are too much!
 
 **G:**
