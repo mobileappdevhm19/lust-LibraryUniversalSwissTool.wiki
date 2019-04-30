@@ -14,3 +14,4 @@
 ## Flutter
 [flutter Layout](https://flutter.dev/docs/development/ui/layout)
 
+[Localication](https://flutter.dev/docs/development/accessibility-and-localization/internationalization)
