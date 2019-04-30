@@ -4,6 +4,12 @@ Welcome to the lust-LibraryUniversalSwissTool wiki!
 This is the place where you can find the documentation to the different widgets and the current status.
 [Widgets](https://github.com/mobileappdevhm19/lust-LibraryUniversalSwissTool/wiki/Widgets)
 
+# Personas
+Different types of student have different needs. To find them, we created two personas of different students.
+You can find them [here](https://github.com/mobileappdevhm19/lust-LibraryUniversalSwissTool/wiki/Personas).
+
+We also interviewed them to find their needings. Take a look at the [interview](https://github.com/mobileappdevhm19/lust-LibraryUniversalSwissTool/wiki/Needfinding).
+
 # Storyboards
 In case you want to remember the story behind that beautiful app. Hit that link!
 [Storyboard](https://github.com/mobileappdevhm19/lust-LibraryUniversalSwissTool/wiki/Storyboards)
