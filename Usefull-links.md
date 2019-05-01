@@ -15,3 +15,5 @@
 [flutter Layout](https://flutter.dev/docs/development/ui/layout)
 
 [Localication](https://flutter.dev/docs/development/accessibility-and-localization/internationalization)
+
+[Widget testing](https://flutter.dev/docs/cookbook/testing/widget/introduction)
