@@ -18,4 +18,4 @@
 
 [Widget testing](https://flutter.dev/docs/cookbook/testing/widget/introduction)
 
-[Flutter charts](https://pub.dartlang.org/packages/flutter_charts)
+[Flutter charts](https://pub.dartlang.org/packages/charts_flutter)
