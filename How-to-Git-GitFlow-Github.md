@@ -88,3 +88,14 @@ When you want to create a new feature or working on an issue that needs somethin
 7. Even if your feature is not complete, create a `Draft Pull request` on GitHub, so that the other teammates can see your changes and leave comments.
 8. When your PR is complete, change the PR to a regular PR. 
 9. Move your item to `review in progress` and wait until you get some feedback.
+
+### Code Review in GitHub
+When you are assigned to a PR as a reviewer, please do so.
+In a review, you have different options.
+
+* Leave your general or line dependent comments.
+* Request changes - that blocks the PR from merging.
+* Approve the PR. - Now you can merge the changes to the develop branch. Do it! We want the changes as soon as possible. Thank you!
+If you think that code should be changed, block the PR. 
+
+ 
