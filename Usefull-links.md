@@ -17,3 +17,5 @@
 [Localication](https://flutter.dev/docs/development/accessibility-and-localization/internationalization)
 
 [Widget testing](https://flutter.dev/docs/cookbook/testing/widget/introduction)
+
+[Flutter charts](https://pub.dartlang.org/packages/flutter_charts)
