@@ -10,6 +10,10 @@ You can find them [here](https://github.com/mobileappdevhm19/lust-LibraryUnivers
 
 We also interviewed them to find their needings. Take a look at the [interview](https://github.com/mobileappdevhm19/lust-LibraryUniversalSwissTool/wiki/Needfinding).
 
+# Requirements
+Find our requirements [here](https://github.com/mobileappdevhm19/lust-LibraryUniversalSwissTool/wiki/Requirements)
+
+
 # Storyboards
 In case you want to remember the story behind that beautiful app. Hit that link!
 [Storyboard](https://github.com/mobileappdevhm19/lust-LibraryUniversalSwissTool/wiki/Storyboards)
