@@ -1,5 +1,9 @@
 Welcome to the lust-LibraryUniversalSwissTool wiki!
 
+# Team structure
+Teamlead: Andre
+Github-Responsible Person: Felix
+
 # Widgets
 This is the place where you can find the documentation to the different widgets and the current status.
 [Widgets](https://github.com/mobileappdevhm19/lust-LibraryUniversalSwissTool/wiki/Widgets)
