@@ -2,6 +2,7 @@ Welcome to the lust-LibraryUniversalSwissTool wiki!
 
 # Team structure
 Teamlead: Andre
+
 Github-Responsible Person: Felix
 
 # Widgets
