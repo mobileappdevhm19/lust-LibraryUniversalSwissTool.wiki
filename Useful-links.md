@@ -10,6 +10,7 @@
 
 ## firestore
 [Data model](https://firebase.google.com/docs/firestore/data-model)
+
 [How to use the firestore connection](https://pub.dev/packages/cloud_firestore#-readme-tab-)
 
 ## Flutter
