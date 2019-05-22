@@ -1,4 +1,4 @@
-# Just a bunch of usefull links.
+# Just a bunch of useful links.
 
 ## Gitflow
 [](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
@@ -8,8 +8,9 @@
 
 [how to sign ios apps without mac](https://medium.com/flutter-community/how-to-sign-flutter-apps-for-ios-automatically-without-a-mac-a2dc9cfa5a6c)
 
-## firestone
+## firestore
 [Data model](https://firebase.google.com/docs/firestore/data-model)
+[How to use the firestore connection](https://pub.dev/packages/cloud_firestore#-readme-tab-)
 
 ## Flutter
 [flutter Layout](https://flutter.dev/docs/development/ui/layout)
