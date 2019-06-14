@@ -1,5 +1,9 @@
 Welcome to the lust-LibraryUniversalSwissTool wiki!
 
+Current status:
+https://docs.google.com/presentation/d/1w4JSzGkPFpwpKqg_LTUzpqNT23oyE8U06JJMR0Iz7IE/edit#slide=id.g598be7fc9d_0_3
+
+
 # Team structure
 Teamlead: Andre
 
